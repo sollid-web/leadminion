@@ -1,0 +1,115 @@
+{
+  "openminion_version": "0.1.27",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "records": [
+    {
+      "run": "forced-1",
+      "mode": "forced",
+      "metadata": "{'agent': 'openminion', 'provider': 'openai', 'model': 'brain-orchestrator', 'inference_steps': '1', 'tool_loop_max_steps': '16', 'tool_loop_termination_reason': 'model_final', 'elapsed_ms': '231917', 'turn_duration_ms': '231917', 'brain_status': 'waiting_user', 'brain_working_status': 'waiting_user', 'llm_call_counts_by_purpose': '{\"act\": 0, \"decide\": 0, \"entry\": 1, \"follow_up\": 0, \"judge\": 0, \"p",
+      "seconds": 239.9,
+      "tool_called": false,
+      "text": "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+      "passed": false
+    },
+    {
+      "run": "model_choice-1",
+      "mode": "model_choice",
+      "metadata": "{'agent': 'openminion', 'provider': 'openai', 'model': 'brain-orchestrator', 'inference_steps': '3', 'tool_loop_max_steps': '16', 'tool_loop_termination_reason': 'model_final', 'elapsed_ms': '568177', 'turn_duration_ms': '568177', 'brain_status': 'error', 'brain_working_status': 'active', 'llm_call_counts_by_purpose': '{\"act\": 2, \"decide\": 0, \"entry\": 1, \"follow_up\": 0, \"judge\": 0, \"plan\": 0, \"ref",
+      "seconds": 571.1,
+      "tool_called": true,
+      "text": "openminion: [act] closure judgment unavailable; turn marked unverified and stopped. Inspect the closure judge before retrying; earlier tool side effects may exist.",
+      "passed": false
+    }
+  ],
+  "portal_calls": [
+    {
+      "run": "forced-1",
+      "seconds": 92.3,
+      "sent_tools": 1,
+      "sent_chars": 7086,
+      "status": 502,
+      "error_body": "{\"error\": {\"message\": \"Model tool arguments do not match the advertised schema.\", \"type\": \"server_error\", \"param\": \"choices[0].message.tool_calls[0].function.arguments\", \"code\": \"model_tool_contract_violation\"}}"
+    },
+    {
+      "run": "forced-1",
+      "seconds": 78.2,
+      "sent_tools": 1,
+      "sent_chars": 10898,
+      "status": 200,
+      "finish_reason": "stop",
+      "content_chars": 73,
+      "tool_calls": 0
+    },
+    {
+      "run": "forced-1",
+      "seconds": 59.2,
+      "sent_tools": 1,
+      "sent_chars": 2732,
+      "status": 502,
+      "error_body": "{\"error\": {\"message\": \"Model tool arguments do not match the advertised schema.\", \"type\": \"server_error\", \"param\": \"choices[0].message.tool_calls[0].function.arguments\", \"code\": \"model_tool_contract_violation\"}}"
+    },
+    {
+      "run": "model_choice-1",
+      "seconds": 82.8,
+      "sent_tools": 1,
+      "sent_chars": 7086,
+      "status": 502,
+      "error_body": "{\"error\": {\"message\": \"Model returned a function that was not advertised in this request.\", \"type\": \"server_error\", \"param\": \"choices[0].message.tool_calls[0].function.name\", \"code\": \"model_tool_contract_violation\"}}"
+    },
+    {
+      "run": "model_choice-1",
+      "seconds": 185.4,
+      "sent_tools": 1,
+      "sent_chars": 10898,
+      "status": 200,
+      "finish_reason": "tool_calls",
+      "content_chars": 0,
+      "tool_calls": 1
+    },
+    {
+      "run": "model_choice-1",
+      "seconds": 50.2,
+      "sent_tools": 1,
+      "sent_chars": 2732,
+      "status": 502,
+      "error_body": "{\"error\": {\"message\": \"Model tool arguments do not match the advertised schema.\", \"type\": \"server_error\", \"param\": \"choices[0].message.tool_calls[0].function.arguments\", \"code\": \"model_tool_contract_violation\"}}"
+    },
+    {
+      "run": "model_choice-1",
+      "seconds": 55.8,
+      "sent_tools": 1,
+      "sent_chars": 11502,
+      "status": 200,
+      "finish_reason": "stop",
+      "content_chars": 21,
+      "tool_calls": 0
+    },
+    {
+      "run": "model_choice-1",
+      "seconds": 50.6,
+      "sent_tools": 1,
+      "sent_chars": 11866,
+      "status": 200,
+      "finish_reason": "stop",
+      "content_chars": 21,
+      "tool_calls": 0
+    },
+    {
+      "run": "model_choice-1",
+      "seconds": 98.6,
+      "sent_tools": 1,
+      "sent_chars": 12335,
+      "status": 502,
+      "error_body": "{\"error\": {\"message\": \"Model response did not contain the required tool call.\", \"type\": \"server_error\", \"param\": \"choices[0].message.tool_calls\", \"code\": \"model_tool_contract_violation\"}}"
+    },
+    {
+      "run": "model_choice-1",
+      "seconds": 41.3,
+      "sent_tools": 1,
+      "sent_chars": 10787,
+      "status": 502,
+      "error_body": "{\"error\": {\"message\": \"Model tool arguments do not match the advertised schema.\", \"type\": \"server_error\", \"param\": \"choices[0].message.tool_calls[0].function.arguments\", \"code\": \"model_tool_contract_violation\"}}"
+    }
+  ]
+}

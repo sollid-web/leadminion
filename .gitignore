@@ -1,0 +1,6 @@
+.venv/
+.openminion/
+*.bak
+.env
+*.key
+__pycache__/

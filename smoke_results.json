@@ -1,0 +1,24 @@
+{
+  "openminion_version": "0.1.27",
+  "python": "3.12.3",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "runs_per_mode": 1,
+  "records": [
+    {
+      "run": 1,
+      "mode": "forced",
+      "ok": false,
+      "error": "ProviderError PROVIDER_ERROR: The configured model provider failed before it could return a decision (openai request failed: Server disconnected without sending a response.). Please retry or switch models.",
+      "seconds": 112.6,
+      "tool_called": false
+    },
+    {
+      "run": 1,
+      "mode": "model_choice",
+      "ok": true,
+      "text": "openminion: [act] closure judgment unavailable; turn marked unverified and stopped. Inspect the closure judge before retrying; earlier tool side effects may exist.",
+      "seconds": 654.1,
+      "tool_called": true
+    }
+  ]
+}
