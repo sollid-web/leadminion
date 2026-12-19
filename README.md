@@ -30,7 +30,7 @@ be trusted with that work, using the SDK's own building blocks.
 | | |
 | --- | --- |
 | Package | `ownerlead` (CLI command: `ownerlead`) |
-| Built on | `openminion` 0.1.x (`Agent`, `@tool`, `approval_callback`, `APIRuntime` config) |
+| Built on | `openminion` 0.1.x (`Agent`, `@tool`, `approval_callback`). Provider config file passed to `Agent` (`config_path`), provider-neutral |
 | Python | 3.11+ |
 | Data | Synthetic only: 30 development and 30 held-out hand-labelled listings |
 | Model used for the results | `openai/gpt-oss-20b` through OpenRouter, tool mode |

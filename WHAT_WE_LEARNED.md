@@ -41,7 +41,8 @@ These are small things I ran into. I hope they help.
 ## What didn't work
 - **The free Groq plan.** I stopped using it after hitting the daily request cap. I moved the main runs to OpenRouter, which cost only cents.
 - **Portal as my main model.** Too slow and too many tool errors for a test I needed to repeat.
-- **Typed output and plain-JSON replies.** Never tested live, for the same too-big-request reason.
+- **Plain-JSON replies (text mode).** I tried it live and every request failed with HTTP 413: an agent with no tools of its own sends a very large default request (about 45,000 characters), more than the free tier allows per minute. Evidence: `ownerlead/results/groq-20b-text.json`.
+- **Typed output.** Not tested properly: on the free Groq plan every request was rejected for the same too-big-request reason.
 
 ## What I'm not sure about
 My data is made up and I labelled it myself, and it's small. I ran the tests only a few times, so small differences between runs don't mean much. I didn't use any real listings, real phone numbers, or scrape any website.
