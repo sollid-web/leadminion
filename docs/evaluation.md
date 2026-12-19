@@ -21,7 +21,7 @@ a miss. Accuracy over answered listings is shown separately.
 ## What we do not claim
 
 - That the model reliably beats the keyword rules. Version 0.7 did not on either set. Version 0.8 did on the held-out
-  set, in one run.
+  set in one run, but not on the development set, where 6 of 10 batches failed.
 - The rules and the first prompt were written with the development set visible, so
   development numbers are optimistic. The held-out set exists for that reason.
 - The held-out set was used once to find a bug (silent batches). The re-ask added in

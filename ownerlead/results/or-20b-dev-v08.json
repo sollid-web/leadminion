@@ -1,0 +1,231 @@
+{
+  "batches": 10,
+  "batches_ok": 4,
+  "listings_expected": 30,
+  "listings_answered": 12,
+  "listings_correct": 12,
+  "accuracy_of_all": 0.4,
+  "seconds_total": 1586.7,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 81.8,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L001",
+          "poster_type": "owner",
+          "evidence": "By owner, no agents please."
+        },
+        {
+          "id": "L002",
+          "poster_type": "owner",
+          "evidence": "FSBO."
+        },
+        {
+          "id": "L003",
+          "poster_type": "owner",
+          "evidence": "No realtors, serious buyers only."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 38.1,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L004",
+          "poster_type": "owner",
+          "evidence": "Direct from the owner"
+        },
+        {
+          "id": "L005",
+          "poster_type": "owner",
+          "evidence": "Selling by owner"
+        },
+        {
+          "id": "L006",
+          "poster_type": "owner",
+          "evidence": "Sold by owner"
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 162.0,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L007",
+          "poster_type": "owner",
+          "evidence": "Owner contact only, no agents."
+        },
+        {
+          "id": "L008",
+          "poster_type": "owner",
+          "evidence": "Private sale."
+        },
+        {
+          "id": "L009",
+          "poster_type": "owner",
+          "evidence": "FSBO, motivated. Call the owner directly."
+        }
+      ],
+      "meta": {
+        "attempts": 3,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: <confident_complete></confident_complete>"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 301.1,
+      "ok": false,
+      "error": "TurnTimeoutError: Turn execution timed out after 300.00 seconds.",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [],
+      "meta": {}
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 24.8,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (openrouter request failed: curl: (6) Could not resolve host: openrouter.ai). Please retry or switch models.",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [],
+      "meta": {}
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 254.0,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L016",
+          "poster_type": "agent",
+          "evidence": "Listed by Summit Realty."
+        },
+        {
+          "id": "L017",
+          "poster_type": "agent",
+          "evidence": "Contact the listing agent."
+        },
+        {
+          "id": "L018",
+          "poster_type": "agent",
+          "evidence": "Realtor-represented sale."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 300.4,
+      "ok": false,
+      "error": "TurnTimeoutError: Turn execution timed out after 300.00 seconds.",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [],
+      "meta": {}
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 300.4,
+      "ok": false,
+      "error": "TurnTimeoutError: Turn execution timed out after 300.00 seconds.",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [],
+      "meta": {}
+    },
+    {
+      "repeat": 0,
+      "batch": 8,
+      "seconds": 119.7,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (openrouter request failed: curl: (6) Could not resolve host: openrouter.ai). Please retry or switch models.",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [],
+      "meta": {}
+    },
+    {
+      "repeat": 0,
+      "batch": 9,
+      "seconds": 4.4,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (openrouter request failed: curl: (6) Could not resolve host: openrouter.ai). Please retry or switch models.",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [],
+      "meta": {}
+    }
+  ]
+}

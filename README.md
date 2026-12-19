@@ -34,7 +34,7 @@ be trusted with that work, using the SDK's own building blocks.
 | Python | 3.11+ |
 | Data | Synthetic only: 30 development and 30 held-out hand-labelled listings |
 | Model used for the results | `openai/gpt-oss-20b` through OpenRouter, tool mode |
-| Not the claim | That the model reliably beats keyword rules. Version 0.7 did not; version 0.8 did on the held-out set, in one run. See [Results](#results) |
+| Not the claim | That the model reliably beats keyword rules. Version 0.7 did not; version 0.8 did on the held-out set in one run, but not on the development set. See [Results](#results) |
 
 All data is invented (fake names, `555-01xx` and `555-02xx` phone numbers). There is no
 scraping, no real person's details, and no attempt to get around any site's protections.
@@ -91,7 +91,7 @@ ownerlead leads --city Riverton --reveal ask      # asks you before any contact 
 
 - Real listings, scraping, or contact data of real people.
 - A claim that the model reliably beats simple rules. Version 0.7 lost to them on both sets; version 0.8 beat them on the
-  held-out set in a single run.
+  held-out set in a single run, but not on the development set, where 6 of 10 batches failed.
 - Skills and scheduled runs as Python API: in OpenMinion 0.1 those are CLI and operator
   surfaces by design. The scripts in `ownerlead/scripts/` use them from the shell.
 
@@ -103,11 +103,16 @@ Numbers below are copied from files in `ownerlead/results/`. Method and caveats 
 | Set | Keyword rules | Model alone | Model + evidence guard |
 | --- | --- | --- | --- |
 | Development, 30 listings x 3 runs, version 0.7 | 28/30 (0.933) | 61/90 (0.678) | 64/90 (0.711) |
+| Development, 30 listings, version 0.8, run 1 (6 of 10 batches failed) | 28/30 (0.933) | 12/30 (0.400) | 11/30 (0.367) |
 | Held-out, 30 unseen listings, version 0.7 | 10/30 (0.333) | 7/30 (0.233) | 9/30 (0.300) |
 | Held-out, version 0.8 | 10/30 (0.333) | 26/30 (0.867) | 26/30 (0.867) |
 
 Note on version 0.8: the held-out set was used once to find a bug; two changes in v0.8 (re-ask and forced first tool call)
 not tested separately; one run; guard added nothing here.
+
+Note on the version 0.8 development runs: in run 1, 3 batches ended in `TurnTimeoutError` and 3 in `ProviderError` (the
+provider's host name could not be resolved); all count as misses. Run 2 was done because run 1 had network and provider
+errors, but it was cut off by the deadline after 3 of 10 batches, so no accuracy is reported for it.
 
 - In version 0.7, when the model answers, it is mostly right: on the development runs the guard leaves 64 of
   its 66 answers correct. The larger problem is that it often does not answer at all

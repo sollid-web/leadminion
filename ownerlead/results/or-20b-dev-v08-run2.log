@@ -1,0 +1,54 @@
+[repeat 0 batch 0] 22.3s ok correct 3/3
+[repeat 0 batch 1] 54.7s ok correct 3/3
+[repeat 0 batch 2] 23.9s ok correct 3/3
+Traceback (most recent call last):
+  File "/home/code/leadminion/.venv/bin/ownerlead", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/code/leadminion/ownerlead/src/ownerlead/cli.py", line 97, in main
+    report = evaluate(
+             ^^^^^^^^^
+  File "/home/code/leadminion/ownerlead/src/ownerlead/evaluate.py", line 47, in evaluate
+    result = classify(batch)
+             ^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/ownerlead/src/ownerlead/classify.py", line 96, in run
+    reply = agent.run(json.dumps(ask), timeout_seconds=timeout_seconds)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/api/agent.py", line 440, in run
+    return self._run_once(
+           ^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/api/agent.py", line 326, in _run_once
+    runtime = self._ensure_runtime()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/api/agent.py", line 143, in _ensure_runtime
+    self._runtime = APIRuntime.from_config_path(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/api/core/bootstrap.py", line 215, in from_config_path
+    return cls.from_manager(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/api/core/bootstrap.py", line 246, in from_manager
+    infrastructure = build_runtime_infrastructure(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/api/core/infrastructure.py", line 147, in build_runtime_infrastructure
+    runtime_storage = build_runtime_storage(
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/modules/storage/runtime/context.py", line 144, in build_runtime_storage
+    engine = StorageEngine.from_config(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/modules/storage/engine.py", line 355, in from_config
+    record = backend_registry.create_record(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/modules/storage/backends/registry.py", line 56, in create_record
+    return _create_backend(
+           ^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/modules/storage/backends/registry.py", line 149, in _create_backend
+    return factory(dict(options or {}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/modules/storage/backends/registry.py", line 157, in _sqlite_record_factory
+    return RecordStoreSQLite(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/modules/storage/record_store.py", line 335, in __init__
+    configure_connection(
+  File "/home/code/leadminion/.venv/lib/python3.12/site-packages/openminion/modules/storage/record_store.py", line 54, in configure_connection
+    connection.execute("PRAGMA journal_mode=WAL")
+KeyboardInterrupt

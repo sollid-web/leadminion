@@ -1,0 +1,11 @@
+[repeat 0 batch 0] 81.8s ok correct 3/3
+[repeat 0 batch 1] 38.1s ok correct 3/3
+[repeat 0 batch 2] 162.0s ok correct 3/3
+[repeat 0 batch 3] 301.1s FAILED TurnTimeoutError: Turn execution timed out after 300.00 seconds. correct 0/3
+[repeat 0 batch 4] 24.8s FAILED ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return correct 0/3
+[repeat 0 batch 5] 254.0s ok correct 3/3
+[repeat 0 batch 6] 300.4s FAILED TurnTimeoutError: Turn execution timed out after 300.00 seconds. correct 0/3
+[repeat 0 batch 7] 300.4s FAILED TurnTimeoutError: Turn execution timed out after 300.00 seconds. correct 0/3
+[repeat 0 batch 8] 119.7s FAILED ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return correct 0/3
+[repeat 0 batch 9] 4.4s FAILED ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return correct 0/3
+{'batches': 10, 'batches_ok': 4, 'listings_expected': 30, 'listings_answered': 12, 'listings_correct': 12, 'accuracy_of_all': 0.4, 'seconds_total': 1586.7}

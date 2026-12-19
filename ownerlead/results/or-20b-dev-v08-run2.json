@@ -1,0 +1,117 @@
+{
+  "batches": 3,
+  "batches_ok": 3,
+  "listings_expected": 9,
+  "listings_answered": 9,
+  "listings_correct": 9,
+  "accuracy_of_all": 1.0,
+  "seconds_total": 100.9,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 22.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L001",
+          "poster_type": "owner",
+          "evidence": "By owner, no agents please."
+        },
+        {
+          "id": "L002",
+          "poster_type": "owner",
+          "evidence": "FSBO."
+        },
+        {
+          "id": "L003",
+          "poster_type": "owner",
+          "evidence": "No realtors"
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 54.7,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L004",
+          "poster_type": "owner",
+          "evidence": "Direct from the owner"
+        },
+        {
+          "id": "L005",
+          "poster_type": "owner",
+          "evidence": "Selling by owner"
+        },
+        {
+          "id": "L006",
+          "poster_type": "owner",
+          "evidence": "Sold by owner"
+        }
+      ],
+      "meta": {
+        "attempts": 2,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 23.9,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L007",
+          "poster_type": "owner",
+          "evidence": "Owner contact only, no agents."
+        },
+        {
+          "id": "L008",
+          "poster_type": "owner",
+          "evidence": "Private sale."
+        },
+        {
+          "id": "L009",
+          "poster_type": "owner",
+          "evidence": "Call the owner directly."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    }
+  ]
+}
