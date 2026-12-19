@@ -1,3 +1,4 @@
+"""Command line entry point: baseline, eval, rescore and leads."""
 from __future__ import annotations
 
 import argparse

@@ -1,3 +1,4 @@
+"""Loads the synthetic listing files; the one place a real, permitted source would plug in."""
 from __future__ import annotations
 
 import json

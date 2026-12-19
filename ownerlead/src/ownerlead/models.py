@@ -1,3 +1,4 @@
+"""Typed records shared by the baseline, the model path and the evaluation."""
 from __future__ import annotations
 
 from typing import Literal

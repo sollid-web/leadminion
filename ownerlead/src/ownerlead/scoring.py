@@ -1,3 +1,4 @@
+"""Lead score for owner-posted listings: time on market and price cuts."""
 from __future__ import annotations
 
 
