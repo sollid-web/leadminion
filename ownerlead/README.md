@@ -42,4 +42,7 @@ ownerlead baseline --data data/heldout.json       # keyword rules, held-out set
 OPENMINION_CONFIG=path/to/agents.json ownerlead eval --data data/heldout.json \
   --repeats 1 --batch 3 --pause 2 --timeout 300 --out results/or-20b-heldout.json
 ownerlead rescore results/or-20b-heldout.json --data data/heldout.json   # without / with evidence guard
+OPENMINION_CONFIG=path/to/agents.json ownerlead eval \
+  --repeats 3 --batch 3 --pause 2 --timeout 300 --out results/or-20b-dev-3x.json
+ownerlead rescore results/or-20b-dev-3x.json
 ```

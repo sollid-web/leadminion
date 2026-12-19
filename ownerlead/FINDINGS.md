@@ -48,18 +48,22 @@ The dev set is `data/listings.json` and the held-out set is `data/heldout.json` 
 | Keyword rules, held-out set | n/a | 30 of 30 | 10 | 0.333 | all 20 misses were labelled `unclear` [verified] |
 | Model alone, held-out set | 3 of 10 | 9 of 30 | 7 | 0.233 | OpenRouter `gpt-oss-20b`, 1 repeat, 348.0 s [verified] |
 | Model + evidence guard, held-out set | 3 of 10 | 9 of 30 | 9 | 0.300 | same saved verdicts, rescored offline [verified] |
-| Model, dev set, 3 repeats | - | - | - | - | still running at the time of this commit |
+| Model alone, dev set, 3 repeats | 22 of 30 | 66 of 90 | 61 | 0.678 | OpenRouter `gpt-oss-20b`; per repeat 0.700, 0.767, 0.567; 1032.4 s [verified] |
+| Model + evidence guard, dev set, 3 repeats | 22 of 30 | 66 of 90 | 64 | 0.711 | same saved verdicts; per repeat 0.700, 0.767, 0.667 [verified] |
 | Model, dev set, single run | 10 of 10 (see note) | 27 of 30 | 23 | 0.767 | single run, older code, no saved verdicts; 772.7 s [verified] |
 | Groq `gpt-oss-20b`, dev set | 2 of 10 | 6 of 30 | 6 | 0.200 | stopped by daily request cap [verified] |
 | Portal `oss-20b`, tool mode | not run | not run | not run | not run | |
 
 Note: the older code marked a batch OK even when it recorded no verdicts; one of those 10 batches had none.
 
-**The model did not beat the keyword rules on the held-out set.** In 7 of 10 batches its turn ended with no verdict
+**The model did not beat the keyword rules on either set.** On the held-out set: in 7 of 10 batches its turn ended with no verdict
 recorded, which accounts for 21 of its 23 misses. We do not know why: the classifier does not save the model's final reply.
+The same thing happened in 8 of 30 batches of the 3-repeat dev run (24 of its 29 misses).
 
 **What the guard changed:** it corrected two wrong `owner` labels to `unclear` (T023 and T024, whose quotes state no
 ownership), raising correct answers from 7 to 9, but it cannot recover the 21 listings the model never answered.
+On the 3-repeat dev run it downgraded five wrong `owner` labels to `unclear`: three became correct (L028, L029, L030), and
+two stayed wrong because L019 is an agent post. It changed no correct label in either run.
 
 ## Limits of this work
 

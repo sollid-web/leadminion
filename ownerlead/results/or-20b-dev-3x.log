@@ -1,0 +1,31 @@
+[repeat 0 batch 0] 33.2s ok correct 3/3
+[repeat 0 batch 1] 28.9s ok correct 3/3
+[repeat 0 batch 2] 26.9s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 0 batch 3] 35.6s ok correct 3/3
+[repeat 0 batch 4] 30.3s ok correct 3/3
+[repeat 0 batch 5] 21.5s ok correct 3/3
+[repeat 0 batch 6] 24.3s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 0 batch 7] 28.2s ok correct 3/3
+[repeat 0 batch 8] 33.5s ok correct 3/3
+[repeat 0 batch 9] 15.6s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 1 batch 0] 44.2s ok correct 3/3
+[repeat 1 batch 1] 38.2s ok correct 3/3
+[repeat 1 batch 2] 25.1s ok correct 3/3
+[repeat 1 batch 3] 27.8s ok correct 3/3
+[repeat 1 batch 4] 23.6s ok correct 3/3
+[repeat 1 batch 5] 27.3s ok correct 3/3
+[repeat 1 batch 6] 38.1s ok correct 2/3
+[repeat 1 batch 7] 30.9s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 1 batch 8] 42.2s ok correct 3/3
+[repeat 1 batch 9] 17.0s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 2 batch 0] 48.2s ok correct 3/3
+[repeat 2 batch 1] 22.4s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 2 batch 2] 28.4s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 2 batch 3] 52.1s ok correct 3/3
+[repeat 2 batch 4] 39.2s ok correct 3/3
+[repeat 2 batch 5] 40.1s ok correct 3/3
+[repeat 2 batch 6] 89.7s ok correct 2/3
+[repeat 2 batch 7] 52.0s ok correct 3/3
+[repeat 2 batch 8] 29.3s FAILED incomplete: answered 0 of 3 (no verdict recorded for the rest) correct 0/3
+[repeat 2 batch 9] 38.6s ok correct 0/3
+{'batches': 30, 'batches_ok': 22, 'listings_expected': 90, 'listings_answered': 66, 'listings_correct': 61, 'accuracy_of_all': 0.678, 'seconds_total': 1032.4}

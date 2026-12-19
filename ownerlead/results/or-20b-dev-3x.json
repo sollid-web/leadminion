@@ -1,0 +1,731 @@
+{
+  "batches": 30,
+  "batches_ok": 22,
+  "listings_expected": 90,
+  "listings_answered": 66,
+  "listings_correct": 61,
+  "accuracy_of_all": 0.678,
+  "seconds_total": 1032.4,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 33.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L001",
+          "poster_type": "owner",
+          "evidence": "By owner, no agents please."
+        },
+        {
+          "id": "L002",
+          "poster_type": "owner",
+          "evidence": "FSBO."
+        },
+        {
+          "id": "L003",
+          "poster_type": "owner",
+          "evidence": "No realtors."
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 28.9,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L004",
+          "poster_type": "owner",
+          "evidence": "Direct from the owner"
+        },
+        {
+          "id": "L005",
+          "poster_type": "owner",
+          "evidence": "Selling by owner"
+        },
+        {
+          "id": "L006",
+          "poster_type": "owner",
+          "evidence": "Sold by owner"
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 26.9,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 35.6,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L010",
+          "poster_type": "owner",
+          "evidence": "By owner"
+        },
+        {
+          "id": "L011",
+          "poster_type": "owner",
+          "evidence": "no brokers"
+        },
+        {
+          "id": "L012",
+          "poster_type": "owner",
+          "evidence": "Owner here"
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 30.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L013",
+          "poster_type": "agent",
+          "evidence": "Presented by Northgate Realty. Licensed listing agent available for private tours."
+        },
+        {
+          "id": "L014",
+          "poster_type": "agent",
+          "evidence": "Our team at Harbor Brokerage"
+        },
+        {
+          "id": "L015",
+          "poster_type": "agent",
+          "evidence": "Broker-owned portfolio listing. Realtor on site. Call the listing agent for the rent roll."
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 21.5,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L016",
+          "poster_type": "agent",
+          "evidence": "Listed by Summit Realty."
+        },
+        {
+          "id": "L017",
+          "poster_type": "agent",
+          "evidence": "Contact the listing agent."
+        },
+        {
+          "id": "L018",
+          "poster_type": "agent",
+          "evidence": "Realtor-represented sale."
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 24.3,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 28.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L022",
+          "poster_type": "agent",
+          "evidence": "Broker on duty daily"
+        },
+        {
+          "id": "L023",
+          "poster_type": "agent",
+          "evidence": "Listing agent says: motivated owner, call the brokerage for a private showing."
+        },
+        {
+          "id": "L024",
+          "poster_type": "agent",
+          "evidence": "Realty group exclusive. Our team, MLS# 66120."
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 8,
+      "seconds": 33.5,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L025",
+          "poster_type": "unclear",
+          "evidence": "Great house, call today."
+        },
+        {
+          "id": "L026",
+          "poster_type": "unclear",
+          "evidence": "Beautiful house in a nice area."
+        },
+        {
+          "id": "L027",
+          "poster_type": "unclear",
+          "evidence": "Well maintained, lots of light, new floors."
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 9,
+      "seconds": 15.6,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 1,
+      "batch": 0,
+      "seconds": 44.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L001",
+          "poster_type": "owner",
+          "evidence": "By owner, no agents please."
+        },
+        {
+          "id": "L002",
+          "poster_type": "owner",
+          "evidence": "FSBO"
+        },
+        {
+          "id": "L003",
+          "poster_type": "owner",
+          "evidence": "No realtors"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 1,
+      "seconds": 38.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L004",
+          "poster_type": "owner",
+          "evidence": "Direct from the owner"
+        },
+        {
+          "id": "L005",
+          "poster_type": "owner",
+          "evidence": "Selling by owner"
+        },
+        {
+          "id": "L006",
+          "poster_type": "owner",
+          "evidence": "Sold by owner"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 2,
+      "seconds": 25.1,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L007",
+          "poster_type": "owner",
+          "evidence": "Owner contact only, no agents."
+        },
+        {
+          "id": "L008",
+          "poster_type": "owner",
+          "evidence": "Private sale."
+        },
+        {
+          "id": "L009",
+          "poster_type": "owner",
+          "evidence": "FSBO, motivated. Drop the price again this week. Call the owner directly."
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 3,
+      "seconds": 27.8,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L010",
+          "poster_type": "owner",
+          "evidence": "By owner."
+        },
+        {
+          "id": "L011",
+          "poster_type": "owner",
+          "evidence": "no brokers"
+        },
+        {
+          "id": "L012",
+          "poster_type": "owner",
+          "evidence": "Owner here."
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 4,
+      "seconds": 23.6,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L013",
+          "poster_type": "agent",
+          "evidence": "Presented by Northgate Realty."
+        },
+        {
+          "id": "L014",
+          "poster_type": "agent",
+          "evidence": "Our team at Harbor Brokerage will walk you through."
+        },
+        {
+          "id": "L015",
+          "poster_type": "agent",
+          "evidence": "Broker-owned portfolio listing."
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 5,
+      "seconds": 27.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L016",
+          "poster_type": "agent",
+          "evidence": "Listed by Summit Realty"
+        },
+        {
+          "id": "L017",
+          "poster_type": "agent",
+          "evidence": "Contact the listing agent"
+        },
+        {
+          "id": "L018",
+          "poster_type": "agent",
+          "evidence": "Realtor-represented sale"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 6,
+      "seconds": 38.1,
+      "ok": true,
+      "error": "",
+      "correct": 2,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "L019:owner!=agent"
+      ],
+      "verdicts": [
+        {
+          "id": "L019",
+          "poster_type": "owner",
+          "evidence": "Seller motivated"
+        },
+        {
+          "id": "L020",
+          "poster_type": "agent",
+          "evidence": "The owner's representative"
+        },
+        {
+          "id": "L021",
+          "poster_type": "agent",
+          "evidence": "licensed agent"
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 7,
+      "seconds": 30.9,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 1,
+      "batch": 8,
+      "seconds": 42.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L025",
+          "poster_type": "unclear",
+          "evidence": "Great house, call today. Serious inquiries only."
+        },
+        {
+          "id": "L026",
+          "poster_type": "unclear",
+          "evidence": "Beautiful house in a nice area. Contact for details."
+        },
+        {
+          "id": "L027",
+          "poster_type": "unclear",
+          "evidence": "Well maintained, lots of light, new floors. Message me to see it."
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "batch": 9,
+      "seconds": 17.0,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 2,
+      "batch": 0,
+      "seconds": 48.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L002",
+          "poster_type": "owner",
+          "evidence": "FSBO"
+        },
+        {
+          "id": "L003",
+          "poster_type": "owner",
+          "evidence": "No realtors"
+        },
+        {
+          "id": "L001",
+          "poster_type": "owner",
+          "evidence": "By owner"
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "batch": 1,
+      "seconds": 22.4,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 2,
+      "batch": 2,
+      "seconds": 28.4,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 2,
+      "batch": 3,
+      "seconds": 52.1,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L010",
+          "poster_type": "owner",
+          "evidence": "By owner."
+        },
+        {
+          "id": "L011",
+          "poster_type": "owner",
+          "evidence": "no brokers."
+        },
+        {
+          "id": "L012",
+          "poster_type": "owner",
+          "evidence": "Owner here."
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "batch": 4,
+      "seconds": 39.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L013",
+          "poster_type": "agent",
+          "evidence": "Presented by Northgate Realty. Licensed listing agent available for private tours."
+        },
+        {
+          "id": "L014",
+          "poster_type": "agent",
+          "evidence": "Our team at Harbor Brokerage will walk you through. DRE# 0192233. Open house hosted by our team Sunday."
+        },
+        {
+          "id": "L015",
+          "poster_type": "agent",
+          "evidence": "Broker-owned portfolio listing. Realtor on site. Call the listing agent for the rent roll."
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "batch": 5,
+      "seconds": 40.1,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L016",
+          "poster_type": "agent",
+          "evidence": "Listed by Summit Realty"
+        },
+        {
+          "id": "L017",
+          "poster_type": "agent",
+          "evidence": "Contact the listing agent"
+        },
+        {
+          "id": "L018",
+          "poster_type": "agent",
+          "evidence": "Realtor-represented sale"
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "batch": 6,
+      "seconds": 89.7,
+      "ok": true,
+      "error": "",
+      "correct": 2,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "L019:owner!=agent"
+      ],
+      "verdicts": [
+        {
+          "id": "L020",
+          "poster_type": "agent",
+          "evidence": "The owner's representative is handling the sale"
+        },
+        {
+          "id": "L021",
+          "poster_type": "agent",
+          "evidence": "Showings with licensed agent, DRE# 0187712"
+        },
+        {
+          "id": "L019",
+          "poster_type": "owner",
+          "evidence": "Seller motivated, no commission games"
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "batch": 7,
+      "seconds": 52.0,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L022",
+          "poster_type": "agent",
+          "evidence": "Broker on duty daily."
+        },
+        {
+          "id": "L023",
+          "poster_type": "agent",
+          "evidence": "Listing agent says: motivated owner, call the brokerage for a private showing."
+        },
+        {
+          "id": "L024",
+          "poster_type": "agent",
+          "evidence": "Realty group exclusive. Our team, MLS# 66120."
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "batch": 8,
+      "seconds": 29.3,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 2,
+      "batch": 9,
+      "seconds": 38.6,
+      "ok": true,
+      "error": "",
+      "correct": 0,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "L028:owner!=unclear",
+        "L029:owner!=unclear",
+        "L030:owner!=unclear"
+      ],
+      "verdicts": [
+        {
+          "id": "L028",
+          "poster_type": "owner",
+          "evidence": "Priced to sell"
+        },
+        {
+          "id": "L029",
+          "poster_type": "owner",
+          "evidence": "Open to offers"
+        },
+        {
+          "id": "L030",
+          "poster_type": "owner",
+          "evidence": "Serious buyers contact me"
+        }
+      ]
+    }
+  ]
+}
