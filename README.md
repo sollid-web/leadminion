@@ -6,7 +6,7 @@
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/python-3.11%2B-blue">
-  <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Tests" src="https://img.shields.io/badge/tests-24%20passing-brightgreen">
   <img alt="Data" src="https://img.shields.io/badge/data-synthetic%20only-6B7280">
 </p>
@@ -156,5 +156,5 @@ Contributor rules are in [CONTRIBUTING.md](CONTRIBUTING.md). Security reports go
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE). This project is not affiliated with the OpenMinion or
+MIT, see [LICENSE](LICENSE). This project is not affiliated with the OpenMinion or
 Cortensor maintainers.
