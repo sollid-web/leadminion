@@ -11,10 +11,15 @@ permitted source would plug in.
 ## SDK building blocks used
 | Block | Where |
 |---|---|
-| `Agent` + `output_type` (Pydantic structured output) | `classify.py` |
-| `@tool` (read-only, idempotent) | `tools.py` |
-| `APIRuntime` config via `OpenMinionConfig` / `agents.json` (provider-neutral) | `cli.py --config` |
-| Timeouts per turn (`timeout_seconds`) | `classify.py` |
+| `Agent` | `classify.py` (used by `eval` and `leads`), `leads.py` (contact reveal) |
+| `@tool`, read-only (`min_scope="READ_ONLY"`) | `record_verdict` in `classify.py`: the agent calls it once per listing |
+| `@tool(dangerous=True)` | `reveal_contact` in `tools.py`, used by `leads --reveal` |
+| `approval_callback` | `leads.py`: the operator allows or denies `reveal_contact`; unit-tested, live run with a model: not run |
+| Runtime config (`agents.json`, provider-neutral) | `--config` or `OPENMINION_CONFIG`, passed to `Agent(config_path=...)` |
+
+Tried but **not validated**: structured output (`output_type`). The evals use the `record_verdict` tool instead.
+
+Skill and schedule (`scripts/install_skill.sh`, `scripts/schedule_leads.sh`): scripts included, not run on my machine.
 
 ## Setup
 ```bash
