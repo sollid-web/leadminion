@@ -1,0 +1,132 @@
+{
+  "batches": 11,
+  "batches_ok": 0,
+  "listings_expected": 22,
+  "listings_answered": 0,
+  "listings_correct": 0,
+  "accuracy_of_all": 0.0,
+  "seconds_total": 1434.7,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 130.0,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 134.7,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 139.3,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 145.1,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 125.9,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 102.9,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 96.6,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 125.0,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 8,
+      "seconds": 124.0,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 9,
+      "seconds": 136.9,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 10,
+      "seconds": 174.3,
+      "ok": false,
+      "error": "ProviderError: PROVIDER_ERROR: The configured model provider failed before it could return a decision (groq request failed with HTTP 413: Request too large for model `openai/gpt-oss-20b` in organization `org_01ma5b7",
+      "correct": 0,
+      "answered": 0,
+      "expected": 2,
+      "wrong": []
+    }
+  ]
+}

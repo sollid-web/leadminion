@@ -1,0 +1,121 @@
+{
+  "batches": 10,
+  "batches_ok": 2,
+  "listings_expected": 30,
+  "listings_answered": 6,
+  "listings_correct": 6,
+  "accuracy_of_all": 0.2,
+  "seconds_total": 195.7,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 54.0,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 118.1,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 2.6,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 2.5,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 2.7,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 2.6,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 2.7,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 3.1,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 8,
+      "seconds": 4.0,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 9,
+      "seconds": 3.4,
+      "ok": false,
+      "error": "ProviderError: RATE_LIMITED: The configured model provider could not continue this turn because it reported a quota, billing, or rate-limit block (groq rate limited: Rate limit reached for model `openai/gpt-oss-20b`",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    }
+  ]
+}

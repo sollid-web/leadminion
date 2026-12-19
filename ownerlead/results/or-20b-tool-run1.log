@@ -1,0 +1,12 @@
+nohup: ignoring input
+[repeat 0 batch 0] 207.1s ok correct 3/3
+[repeat 0 batch 1] 45.6s ok correct 3/3
+[repeat 0 batch 2] 19.6s ok correct 0/3
+[repeat 0 batch 3] 28.3s ok correct 3/3
+[repeat 0 batch 4] 138.0s ok correct 3/3
+[repeat 0 batch 5] 134.6s ok correct 3/3
+[repeat 0 batch 6] 51.9s ok correct 2/3
+[repeat 0 batch 7] 32.3s ok correct 3/3
+[repeat 0 batch 8] 81.2s ok correct 3/3
+[repeat 0 batch 9] 34.1s ok correct 0/3
+{'batches': 10, 'batches_ok': 10, 'listings_expected': 30, 'listings_answered': 27, 'listings_correct': 23, 'accuracy_of_all': 0.767, 'seconds_total': 772.7}

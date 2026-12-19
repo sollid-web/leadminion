@@ -1,0 +1,9 @@
+.venv/
+.openminion/
+groq*/
+*.bak
+.env
+*.key
+__pycache__/
+*.egg-info/
+var/

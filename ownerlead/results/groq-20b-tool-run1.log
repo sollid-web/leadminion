@@ -1,0 +1,12 @@
+nohup: ignoring input
+[repeat 0 batch 0] 54.0s ok correct 3/3
+[repeat 0 batch 1] 118.1s ok correct 3/3
+[repeat 0 batch 2] 2.6s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+[repeat 0 batch 3] 2.5s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+[repeat 0 batch 4] 2.7s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+[repeat 0 batch 5] 2.6s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+[repeat 0 batch 6] 2.7s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+[repeat 0 batch 7] 3.1s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+[repeat 0 batch 8] 4.0s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+[repeat 0 batch 9] 3.4s FAILED ProviderError: RATE_LIMITED: The configured model provider could not continue this turn be correct 0/3
+{'batches': 10, 'batches_ok': 2, 'listings_expected': 30, 'listings_answered': 6, 'listings_correct': 6, 'accuracy_of_all': 0.2, 'seconds_total': 195.7}

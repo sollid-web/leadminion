@@ -1,0 +1,127 @@
+{
+  "batches": 10,
+  "batches_ok": 10,
+  "listings_expected": 30,
+  "listings_answered": 27,
+  "listings_correct": 23,
+  "accuracy_of_all": 0.767,
+  "seconds_total": 772.7,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 207.1,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 45.6,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 19.6,
+      "ok": true,
+      "error": "",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 28.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 138.0,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 134.6,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 51.9,
+      "ok": true,
+      "error": "",
+      "correct": 2,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "L019:owner!=agent"
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 32.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 8,
+      "seconds": 81.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": []
+    },
+    {
+      "repeat": 0,
+      "batch": 9,
+      "seconds": 34.1,
+      "ok": true,
+      "error": "",
+      "correct": 0,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "L028:owner!=unclear",
+        "L029:owner!=unclear",
+        "L030:owner!=unclear"
+      ]
+    }
+  ]
+}

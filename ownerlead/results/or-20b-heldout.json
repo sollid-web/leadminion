@@ -1,0 +1,182 @@
+{
+  "batches": 10,
+  "batches_ok": 3,
+  "listings_expected": 30,
+  "listings_answered": 9,
+  "listings_correct": 7,
+  "accuracy_of_all": 0.233,
+  "seconds_total": 348.0,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 55.5,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 29.9,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 32.2,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 31.6,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 37.7,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 46.8,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T016",
+          "poster_type": "agent",
+          "evidence": "Joint sole agents."
+        },
+        {
+          "id": "T017",
+          "poster_type": "agent",
+          "evidence": "Let our advisors guide you"
+        },
+        {
+          "id": "T018",
+          "poster_type": "agent",
+          "evidence": "Managed and sold by Lakeshore Lettings & Sales"
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 34.6,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T019",
+          "poster_type": "agent",
+          "evidence": "On the market with Pinegate Homes."
+        },
+        {
+          "id": "T020",
+          "poster_type": "agent",
+          "evidence": "Sale handled on behalf of the owners by our auction team."
+        },
+        {
+          "id": "T021",
+          "poster_type": "agent",
+          "evidence": "Exclusive instruction"
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 46.7,
+      "ok": true,
+      "error": "",
+      "correct": 1,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "T023:owner!=unclear",
+        "T024:owner!=unclear"
+      ],
+      "verdicts": [
+        {
+          "id": "T022",
+          "poster_type": "agent",
+          "evidence": "quote the agency reference"
+        },
+        {
+          "id": "T023",
+          "poster_type": "owner",
+          "evidence": "Nice neighbourhood, three bedrooms, ready now."
+        },
+        {
+          "id": "T024",
+          "poster_type": "owner",
+          "evidence": "Must sell this month"
+        }
+      ]
+    },
+    {
+      "repeat": 0,
+      "batch": 8,
+      "seconds": 16.2,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    },
+    {
+      "repeat": 0,
+      "batch": 9,
+      "seconds": 16.8,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": []
+    }
+  ]
+}

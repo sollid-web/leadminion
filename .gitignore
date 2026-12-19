@@ -4,3 +4,7 @@
 .env
 *.key
 __pycache__/
+or20/
+groq20/
+groq/
+portal_cfg/
