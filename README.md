@@ -112,7 +112,8 @@ not tested separately; one run; guard added nothing here.
 
 Note on the version 0.8 development runs: in run 1, 3 batches ended in `TurnTimeoutError` and 3 in `ProviderError` (the
 provider's host name could not be resolved); all count as misses. Run 2 was done because run 1 had network and provider
-errors, but it was cut off by the deadline after 3 of 10 batches, so no accuracy is reported for it.
+errors, but it was cut off by the deadline after 3 of 10 batches. Run 3 was cut off by a time limit after 8 of 10 batches. No accuracy
+is reported for either. In run 3 one batch stayed silent after all 3 attempts, so version 0.8 does not fully remove silent batches.
 
 - In version 0.7, when the model answers, it is mostly right: on the development runs the guard leaves 64 of
   its 66 answers correct. The larger problem is that it often does not answer at all

@@ -1,0 +1,280 @@
+{
+  "batches": 8,
+  "batches_ok": 7,
+  "listings_expected": 24,
+  "listings_answered": 21,
+  "listings_correct": 21,
+  "accuracy_of_all": 0.875,
+  "seconds_total": 468.7,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 61.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L001",
+          "poster_type": "owner",
+          "evidence": "By owner, no agents please."
+        },
+        {
+          "id": "L002",
+          "poster_type": "owner",
+          "evidence": "FSBO. I bought this unit in 2019 and renovated the kitchen."
+        },
+        {
+          "id": "L003",
+          "poster_type": "owner",
+          "evidence": "No realtors, serious buyers only."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 71.5,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L004",
+          "poster_type": "owner",
+          "evidence": "Direct from the owner"
+        },
+        {
+          "id": "L005",
+          "poster_type": "owner",
+          "evidence": "Selling by owner"
+        },
+        {
+          "id": "L006",
+          "poster_type": "owner",
+          "evidence": "Sold by owner"
+        }
+      ],
+      "meta": {
+        "attempts": 3,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 83.4,
+      "ok": false,
+      "error": "incomplete: answered 0 of 3 (no verdict recorded for the rest)",
+      "correct": 0,
+      "answered": 0,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [],
+      "meta": {
+        "attempts": 3,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions."
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 41.4,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L010",
+          "poster_type": "owner",
+          "evidence": "By owner."
+        },
+        {
+          "id": "L011",
+          "poster_type": "owner",
+          "evidence": "no brokers"
+        },
+        {
+          "id": "L012",
+          "poster_type": "owner",
+          "evidence": "Owner here."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 25.9,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L013",
+          "poster_type": "agent",
+          "evidence": "Presented by Northgate Realty. Licensed listing agent available"
+        },
+        {
+          "id": "L014",
+          "poster_type": "agent",
+          "evidence": "Our team at Harbor Brokerage will walk you through"
+        },
+        {
+          "id": "L015",
+          "poster_type": "agent",
+          "evidence": "Broker-owned portfolio listing"
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 84.0,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L016",
+          "poster_type": "agent",
+          "evidence": "Listed by Summit Realty. Licensed and bonded."
+        },
+        {
+          "id": "L017",
+          "poster_type": "agent",
+          "evidence": "Contact the listing agent."
+        },
+        {
+          "id": "L018",
+          "poster_type": "agent",
+          "evidence": "Realtor-represented sale."
+        }
+      ],
+      "meta": {
+        "attempts": 2,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: <confident_complete/>"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 29.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L019",
+          "poster_type": "agent",
+          "evidence": "no commission games"
+        },
+        {
+          "id": "L020",
+          "poster_type": "agent",
+          "evidence": "The owner's representative is handling the sale. Direct inquiries to our firm."
+        },
+        {
+          "id": "L021",
+          "poster_type": "agent",
+          "evidence": "Showings with licensed agent"
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 71.9,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "L022",
+          "poster_type": "agent",
+          "evidence": "Broker on duty daily."
+        },
+        {
+          "id": "L023",
+          "poster_type": "agent",
+          "evidence": "Listing agent says: motivated owner, call the brokerage for a private showing."
+        },
+        {
+          "id": "L024",
+          "poster_type": "agent",
+          "evidence": "Realty group exclusive. Our team, MLS# 66120."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    }
+  ]
+}
