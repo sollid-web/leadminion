@@ -21,6 +21,7 @@ class BatchRecord:
     expected: int = 0
     wrong: list[str] = field(default_factory=list)
     verdicts: list[dict] = field(default_factory=list)  # raw model verdicts, for offline rescoring
+    meta: dict = field(default_factory=dict)  # attempts, replies, rejected ids (diagnostics)
 
 
 def chunks(items: list[Listing], size: int) -> list[list[Listing]]:
@@ -53,6 +54,7 @@ def evaluate(
                             rec.correct += 1
                         else:
                             rec.wrong.append(f"{v.id}:{v.poster_type}!={labels[v.id]}")
+                rec.meta = dict(getattr(classify, "last_meta", {}) or {})
                 rec.ok = rec.answered == rec.expected
                 if not rec.ok:
                     rec.error = f"incomplete: answered {rec.answered} of {rec.expected} (no verdict recorded for the rest)"

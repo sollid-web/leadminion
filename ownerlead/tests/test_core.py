@@ -170,3 +170,55 @@ def test_rescore_with_and_without_guard():
     assert rescore(rep, ls, False)["correct"] == 1
     g = rescore(rep, ls, True)
     assert g["correct"] == 2 and g["downgraded"] == ["L030:owner->unclear"]
+
+
+def test_tool_mode_reasks_only_for_missing_listings(monkeypatch):
+    import ownerlead.classify as cl
+
+    calls = []
+
+    class FakeReply:
+        text = "done"
+
+    class FakeAgent:
+        def __init__(self, **kw):
+            self.tool = kw["tools"][0]
+            self.forced = kw["forced_tools"]
+
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+
+        def run(self, message, timeout_seconds=None):
+            ids = [row["id"] for row in __import__("json").loads(message)]
+            calls.append(ids)
+            if len(calls) == 1:          # first attempt: model answers only the first listing
+                self.tool(id=ids[0], poster_type="owner", evidence="by owner")
+            else:                         # re-ask: answers everything it is asked
+                for i in ids:
+                    self.tool(id=i, poster_type="agent", evidence="listing agent")
+            return FakeReply()
+
+    monkeypatch.setattr(cl, "Agent", FakeAgent)
+    ls = load_listings()[:3]
+    run = cl.make_openminion_classifier(None, None)
+    res = run(ls)
+    assert [v.id for v in res.verdicts] == [x.id for x in ls]
+    assert calls[1] == [ls[1].id, ls[2].id]       # only the missing ones were asked again
+    assert run.last_meta["attempts"] == 2
+
+
+def test_tool_mode_gives_up_after_max_attempts(monkeypatch):
+    import ownerlead.classify as cl
+
+    class Silent:
+        def __init__(self, **kw): pass
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+        def run(self, message, timeout_seconds=None):
+            class R: text = "I will not call the tool"
+            return R()
+
+    monkeypatch.setattr(cl, "Agent", Silent)
+    run = cl.make_openminion_classifier(None, None, max_attempts=2)
+    assert run(load_listings()[:2]).verdicts == []
+    assert run.last_meta["attempts"] == 2

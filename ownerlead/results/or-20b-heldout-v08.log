@@ -1,0 +1,11 @@
+[repeat 0 batch 0] 53.9s ok correct 3/3
+[repeat 0 batch 1] 76.5s ok correct 3/3
+[repeat 0 batch 2] 266.4s ok correct 3/3
+[repeat 0 batch 3] 190.3s ok correct 3/3
+[repeat 0 batch 4] 42.9s ok correct 2/3
+[repeat 0 batch 5] 55.7s ok correct 3/3
+[repeat 0 batch 6] 219.1s ok correct 3/3
+[repeat 0 batch 7] 151.5s ok correct 2/3
+[repeat 0 batch 8] 124.5s ok correct 1/3
+[repeat 0 batch 9] 112.2s ok correct 3/3
+{'batches': 10, 'batches_ok': 10, 'listings_expected': 30, 'listings_answered': 30, 'listings_correct': 26, 'accuracy_of_all': 0.867, 'seconds_total': 1293.0}

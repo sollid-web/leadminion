@@ -40,14 +40,18 @@ visible, so dev-set numbers are optimistic. `data/heldout.json` is a separate 30
 
 ## Results
 Numbers and their caveats are in [FINDINGS.md](FINDINGS.md); raw per-batch output is in [`results/`](results/).
+Held-out set, 30 listings: keyword rules 10 correct; model 7 correct in version 0.7 (9 answered) and 26 correct in version 0.8
+(all answered; still 26 with the evidence guard). One repeat each; see FINDINGS.md for what changed and why.
+
 To reproduce (model calls need `OPENROUTER_API_KEY` in your environment and your own OpenMinion config):
 ```bash
 ownerlead baseline                                # keyword rules, dev set
 ownerlead baseline --data data/heldout.json       # keyword rules, held-out set
 OPENMINION_CONFIG=path/to/agents.json ownerlead eval --data data/heldout.json \
-  --repeats 1 --batch 3 --pause 2 --timeout 300 --out results/or-20b-heldout.json
-ownerlead rescore results/or-20b-heldout.json --data data/heldout.json   # without / with evidence guard
+  --repeats 1 --batch 3 --pause 2 --timeout 300 --out results/or-20b-heldout-v08.json
+ownerlead rescore results/or-20b-heldout-v08.json --data data/heldout.json   # without / with evidence guard
 OPENMINION_CONFIG=path/to/agents.json ownerlead eval \
-  --repeats 3 --batch 3 --pause 2 --timeout 300 --out results/or-20b-dev-3x.json
+  --repeats 3 --batch 3 --pause 2 --timeout 300 --attempts 1 --no-force --out results/or-20b-dev-3x.json   # v0.7 behaviour
 ownerlead rescore results/or-20b-dev-3x.json
+# version 0.7 held-out run: the first eval command with --attempts 1 --no-force; saved in results/or-20b-heldout.json
 ```

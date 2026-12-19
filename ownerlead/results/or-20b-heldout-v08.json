@@ -1,0 +1,373 @@
+{
+  "batches": 10,
+  "batches_ok": 10,
+  "listings_expected": 30,
+  "listings_answered": 30,
+  "listings_correct": 26,
+  "accuracy_of_all": 0.867,
+  "seconds_total": 1293.0,
+  "records": [
+    {
+      "repeat": 0,
+      "batch": 0,
+      "seconds": 53.9,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T001",
+          "poster_type": "owner",
+          "evidence": "Selling my late mother's house myself. I'm the homeowner"
+        },
+        {
+          "id": "T002",
+          "poster_type": "owner",
+          "evidence": "I own this apartment and have decided to sell it without a middleman"
+        },
+        {
+          "id": "T003",
+          "poster_type": "owner",
+          "evidence": "Direct from the homeowner"
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 1,
+      "seconds": 76.5,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T004",
+          "poster_type": "owner",
+          "evidence": "Selling it ourselves, no agency fee added."
+        },
+        {
+          "id": "T005",
+          "poster_type": "owner",
+          "evidence": "As the owner, I can offer instalments to the right buyer. I'm selling this house myself."
+        },
+        {
+          "id": "T006",
+          "poster_type": "owner",
+          "evidence": "We lived here for 20 years and are now selling it ourselves. No agents or brokers, please."
+        }
+      ],
+      "meta": {
+        "attempts": 2,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 2,
+      "seconds": 266.4,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T007",
+          "poster_type": "owner",
+          "evidence": "Owner here, selling my studio flat privately."
+        },
+        {
+          "id": "T008",
+          "poster_type": "owner",
+          "evidence": "Selling our family compound ourselves. Serious buyers only, we won't deal with agencies."
+        },
+        {
+          "id": "T009",
+          "poster_type": "owner",
+          "evidence": "I renovated this terrace myself and now I'm selling it directly."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: T007: owner (Evidence: 'Owner here, selling my studio flat privately.')\\nT008: owner (Evidence: 'Selling our family compound ourselves.')\\nT009: own"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 3,
+      "seconds": 190.3,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T010",
+          "poster_type": "owner",
+          "evidence": "Selling my own property privately; I am the registered owner."
+        },
+        {
+          "id": "T011",
+          "poster_type": "owner",
+          "evidence": "My husband and I are selling our home ourselves."
+        },
+        {
+          "id": "T012",
+          "poster_type": "agent",
+          "evidence": "Offered by Crestview Properties. Licence no. 40211."
+        }
+      ],
+      "meta": {
+        "attempts": 3,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: I couldn't provide a grounded current general answer because Missing exact-date evidence for an exact-date freshness answer.. Please retry with live"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 4,
+      "seconds": 42.9,
+      "ok": true,
+      "error": "",
+      "correct": 2,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "T014:unclear!=agent"
+      ],
+      "verdicts": [
+        {
+          "id": "T013",
+          "poster_type": "agent",
+          "evidence": "Marketed exclusively by Bayside Estates."
+        },
+        {
+          "id": "T014",
+          "poster_type": "unclear",
+          "evidence": "Instructed by the vendor."
+        },
+        {
+          "id": "T015",
+          "poster_type": "agent",
+          "evidence": "Listing presented by Ana Ruiz, senior sales associate at Orchard Group."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 5,
+      "seconds": 55.7,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T016",
+          "poster_type": "agent",
+          "evidence": "Joint sole agents"
+        },
+        {
+          "id": "T017",
+          "poster_type": "agent",
+          "evidence": "Meridian portfolio"
+        },
+        {
+          "id": "T018",
+          "poster_type": "agent",
+          "evidence": "Managed and sold by Lakeshore Lettings & Sales"
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 6,
+      "seconds": 219.1,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T019",
+          "poster_type": "agent",
+          "evidence": "On the market with Pinegate Homes."
+        },
+        {
+          "id": "T020",
+          "poster_type": "agent",
+          "evidence": "Sale handled on behalf of the owners by our auction team."
+        },
+        {
+          "id": "T021",
+          "poster_type": "agent",
+          "evidence": "Exclusive instruction. Book a tour with a member of the Harbourlight team."
+        }
+      ],
+      "meta": {
+        "attempts": 2,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 7,
+      "seconds": 151.5,
+      "ok": true,
+      "error": "",
+      "correct": 2,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "T024:owner!=unclear"
+      ],
+      "verdicts": [
+        {
+          "id": "T022",
+          "poster_type": "agent",
+          "evidence": "quote the agency reference"
+        },
+        {
+          "id": "T023",
+          "poster_type": "unclear",
+          "evidence": "Message for details."
+        },
+        {
+          "id": "T024",
+          "poster_type": "owner",
+          "evidence": "Any reasonable offer considered"
+        }
+      ],
+      "meta": {
+        "attempts": 2,
+        "texts": [
+          "openminion: I could not safely update the task conditions. Please restate the current task and its required conditions.",
+          "openminion: done"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 8,
+      "seconds": 124.5,
+      "ok": true,
+      "error": "",
+      "correct": 1,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [
+        "T025:agent!=unclear",
+        "T026:agent!=unclear"
+      ],
+      "verdicts": [
+        {
+          "id": "T025",
+          "poster_type": "agent",
+          "evidence": "Contact us."
+        },
+        {
+          "id": "T026",
+          "poster_type": "agent",
+          "evidence": "Call to arrange a viewing."
+        },
+        {
+          "id": "T027",
+          "poster_type": "unclear",
+          "evidence": "Genuine buyers welcome, serious enquiries only."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: T025 - unclear - \"Contact us.\"\nT026 - unclear - \"Call to arrange a viewing.\"\nT027 - unclear - \"Genuine buyers welcome, serious enquiries only.\"\n\ndon"
+        ],
+        "rejected": []
+      }
+    },
+    {
+      "repeat": 0,
+      "batch": 9,
+      "seconds": 112.2,
+      "ok": true,
+      "error": "",
+      "correct": 3,
+      "answered": 3,
+      "expected": 3,
+      "wrong": [],
+      "verdicts": [
+        {
+          "id": "T028",
+          "poster_type": "unclear",
+          "evidence": "Reach out for the address."
+        },
+        {
+          "id": "T029",
+          "poster_type": "unclear",
+          "evidence": "Enquire now."
+        },
+        {
+          "id": "T030",
+          "poster_type": "unclear",
+          "evidence": "Priced below market."
+        }
+      ],
+      "meta": {
+        "attempts": 1,
+        "texts": [
+          "openminion: I couldn't provide a grounded current regulation answer because Missing exact-date evidence for an exact-date freshness answer.. Please retry with l"
+        ],
+        "rejected": []
+      }
+    }
+  ]
+}

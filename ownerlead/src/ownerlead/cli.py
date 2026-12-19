@@ -54,6 +54,8 @@ def main() -> int:
     e.add_argument("--pause", type=float, default=0.0, help="seconds between batches (rate limits)")
     e.add_argument("--mode", choices=["tool", "text", "structured"], default="tool",
                    help="tool: agent calls a @tool per listing (default); text: plain JSON reply; structured: SDK output_type")
+    e.add_argument("--attempts", type=int, default=3, help="re-ask for listings left unlabelled, up to N tries")
+    e.add_argument("--no-force", action="store_true", help="do not force the first tool call")
     e.add_argument("--timeout", type=float, default=240.0, help="seconds allowed per batch")
     e.add_argument("--out", default="results/eval.json")
     e.add_argument("--config", default=os.getenv("OPENMINION_CONFIG"))
@@ -92,7 +94,8 @@ def main() -> int:
         Path(a.out).write_text(json.dumps(summarize(records), indent=2))  # saved after every batch
 
     report = evaluate(
-        make_openminion_classifier(a.config, a.agent, timeout_seconds=a.timeout, mode=a.mode),
+        make_openminion_classifier(a.config, a.agent, timeout_seconds=a.timeout, mode=a.mode,
+                                   max_attempts=a.attempts, force=not a.no_force),
         listings, a.repeats, a.batch, a.pause, on_batch=progress,
     )
     Path(a.out).write_text(json.dumps(report, indent=2))

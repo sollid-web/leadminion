@@ -66,24 +66,37 @@ def make_openminion_classifier(
     agent_id: str | None = None,
     timeout_seconds: float = 600,
     mode: str = "tool",
+    max_attempts: int = 3,
+    force: bool = True,
 ) -> Classifier:
     def run(batch: list[Listing]) -> BatchResult:
         payload = [{"id": x.id, "title": x.title, "description": x.description} for x in batch]
         if mode == "tool":
             collector = VerdictCollector()
+            meta = {"attempts": 0, "texts": []}
 
             @tool(min_scope="READ_ONLY", idempotent=True)
             def record_verdict(id: str, poster_type: str, evidence: str) -> str:
                 """Record the poster type (owner, agent or unclear) and an evidence quote for one listing id."""
                 return collector.record(id, poster_type, evidence)
 
-            with Agent(
-                config_path=config_path,
-                agent_id=agent_id,
-                instructions=TOOL_INSTRUCTIONS,
-                tools=[record_verdict],
-            ) as agent:
-                agent.run(json.dumps(payload), timeout_seconds=timeout_seconds)
+            for _ in range(max_attempts):
+                pending = [x for x in batch if x.id not in collector.verdicts]
+                if not pending:
+                    break
+                meta["attempts"] += 1
+                ask = [{"id": x.id, "title": x.title, "description": x.description} for x in pending]
+                with Agent(
+                    config_path=config_path,
+                    agent_id=agent_id,
+                    instructions=TOOL_INSTRUCTIONS,
+                    tools=[record_verdict],
+                    forced_tools=["record_verdict"] if force else None,
+                ) as agent:
+                    reply = agent.run(json.dumps(ask), timeout_seconds=timeout_seconds)
+                meta["texts"].append(str(reply.text)[:160])
+            meta["rejected"] = list(collector.rejected)
+            run.last_meta = meta
             return collector.result()
         if mode == "text":
             with Agent(
@@ -99,4 +112,5 @@ def make_openminion_classifier(
         ) as agent:
             return agent.run(json.dumps(payload), timeout_seconds=timeout_seconds).output
 
+    run.last_meta = {}
     return run

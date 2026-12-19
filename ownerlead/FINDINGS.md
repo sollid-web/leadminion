@@ -11,9 +11,9 @@ Cortensor Portal (`oss-20b`); and on OpenRouter.
 
 | Block | What we did | Result |
 |---|---|---|
-| `Agent` + `@tool` (read-only) | `record_verdict` tool called once per listing to classify owner/agent/unclear | Works. 2 batches, 6 of 6 labels correct on Groq `gpt-oss-20b` [verified]; on OpenRouter the model often ends a turn without recording any verdict (see Evaluation results) [verified] |
+| `Agent` + `@tool` (read-only) | `record_verdict` tool called once per listing to classify owner/agent/unclear | Works. 2 batches, 6 of 6 labels correct on Groq `gpt-oss-20b` [verified]; on OpenRouter, version 0.7 often ended a turn without recording any verdict; version 0.8 recorded all 30 held-out verdicts (see Evaluation results) [verified] |
 | Structured output (`output_type`) | Tried first | Not validated: on the free Groq tier every request failed before the model could answer (see finding 5). Retest on OpenRouter: not run |
-| Approval gate (`dangerous=True` tool + `approval_callback`) | `reveal_contact` asks the operator y/N; only that tool can be allowed, once | Decision logic unit-tested [verified: suite of 22 tests passes]; live run with a model: not run |
+| Approval gate (`dangerous=True` tool + `approval_callback`) | `reveal_contact` asks the operator y/N; only that tool can be allowed, once | Decision logic unit-tested [verified: suite of 24 tests passes]; live run with a model: not run |
 | Sessions (`session_id`) | One session per city for the contact-reveal agent | Used in code; continuity test: not run |
 | Skills (CLI) | Ingest, validate and admit `ownerlead.detect_poster` | Lifecycle works [sandbox]; on author's machine: not run |
 | Scheduled tasks (CLI) | `schedule create` for a daily "new leads" run | [sandbox: create works after setup; only runs while the daemon runs] |
@@ -46,28 +46,45 @@ The dev set is `data/listings.json` and the held-out set is `data/heldout.json` 
 |---|---|---|---|---|---|
 | Keyword rules, dev set | n/a | 30 of 30 | 28 | 0.933 | no model [verified] |
 | Keyword rules, held-out set | n/a | 30 of 30 | 10 | 0.333 | all 20 misses were labelled `unclear` [verified] |
-| Model alone, held-out set | 3 of 10 | 9 of 30 | 7 | 0.233 | OpenRouter `gpt-oss-20b`, 1 repeat, 348.0 s [verified] |
-| Model + evidence guard, held-out set | 3 of 10 | 9 of 30 | 9 | 0.300 | same saved verdicts, rescored offline [verified] |
-| Model alone, dev set, 3 repeats | 22 of 30 | 66 of 90 | 61 | 0.678 | OpenRouter `gpt-oss-20b`; per repeat 0.700, 0.767, 0.567; 1032.4 s [verified] |
-| Model + evidence guard, dev set, 3 repeats | 22 of 30 | 66 of 90 | 64 | 0.711 | same saved verdicts; per repeat 0.700, 0.767, 0.667 [verified] |
+| Model alone, held-out set, version 0.7 (no re-ask) | 3 of 10 | 9 of 30 | 7 | 0.233 | OpenRouter `gpt-oss-20b`, 1 repeat, 348.0 s [verified] |
+| Model + evidence guard, held-out set, version 0.7 (no re-ask) | 3 of 10 | 9 of 30 | 9 | 0.300 | same saved verdicts, rescored offline [verified] |
+| Model alone, held-out set, version 0.8 (re-ask + forced first tool call) | 10 of 10 | 30 of 30 | 26 | 0.867 | OpenRouter `gpt-oss-20b`, 1 repeat, 1293.0 s [verified] |
+| Model + evidence guard, held-out set, version 0.8 | 10 of 10 | 30 of 30 | 26 | 0.867 | same saved verdicts, rescored offline [verified] |
+| Model alone, dev set, version 0.7, 3 repeats | 22 of 30 | 66 of 90 | 61 | 0.678 | OpenRouter `gpt-oss-20b`; per repeat 0.700, 0.767, 0.567; 1032.4 s [verified] |
+| Model + evidence guard, dev set, version 0.7, 3 repeats | 22 of 30 | 66 of 90 | 64 | 0.711 | same saved verdicts; per repeat 0.700, 0.767, 0.667 [verified] |
 | Model, dev set, single run | 10 of 10 (see note) | 27 of 30 | 23 | 0.767 | single run, older code, no saved verdicts; 772.7 s [verified] |
 | Groq `gpt-oss-20b`, dev set | 2 of 10 | 6 of 30 | 6 | 0.200 | stopped by daily request cap [verified] |
+| Model, dev set, version 0.8 | not run | not run | not run | not run | |
 | Portal `oss-20b`, tool mode | not run | not run | not run | not run | |
 
 Note: the older code marked a batch OK even when it recorded no verdicts; one of those 10 batches had none.
 
-**The model did not beat the keyword rules on either set.** On the held-out set: in 7 of 10 batches its turn ended with no verdict
-recorded, which accounts for 21 of its 23 misses. We do not know why: the classifier does not save the model's final reply.
+**Version 0.7 did not beat the keyword rules on either set.** On the held-out set, in 7 of 10 batches its turn ended with no verdict
+recorded, which accounts for 21 of its 23 misses. Version 0.7 did not save the model's final reply, so those files do not show why.
 The same thing happened in 8 of 30 batches of the 3-repeat dev run (24 of its 29 misses).
 
-**What the guard changed:** it corrected two wrong `owner` labels to `unclear` (T023 and T024, whose quotes state no
+**What version 0.8 changed, and when.** The re-ask was added after seeing silent batches in the v0.7 held-out run. It asks
+again (up to 3 attempts) only for listings that have no recorded verdict, and it does not use labels. Version 0.8 also forces
+the first tool call to be `record_verdict`; we did not test the two changes separately, so we cannot say how much each
+contributed. Because the change was prompted by this held-out set, the set is no longer fully unseen for v0.8.
+
+**Version 0.8 beat the keyword rules on the held-out set**, 26 of 30 against 10 of 30, in a single repeat. 4 of 10 batches needed
+more than one attempt; in all 4 the first reply began "I could not safely update the task conditions". The run took 1293.0 s
+against 348.0 s for v0.7. The 4 wrong labels were T014 (agent labelled `unclear`), T024 (unclear labelled `owner`), and T025 and
+T026 (unclear labelled `agent`).
+
+**What the guard changed (v0.8):** nothing overall. It fixed T024 but turned a correct `agent` label into `unclear` (T012),
+because the model's quote joined two separate phrases and so was not found word for word in the listing.
+
+**What the guard changed (v0.7):** on the held-out set it corrected two wrong `owner` labels to `unclear` (T023 and T024, whose quotes state no
 ownership), raising correct answers from 7 to 9, but it cannot recover the 21 listings the model never answered.
 On the 3-repeat dev run it downgraded five wrong `owner` labels to `unclear`: three became correct (L028, L029, L030), and
-two stayed wrong because L019 is an agent post. It changed no correct label in either run.
+two stayed wrong because L019 is an agent post. It changed no correct label in either v0.7 run.
 
 ## Limits of this work
 
 - The fixture is 30 synthetic listings labelled by the author; rules and prompt were written with it visible, so dev-set accuracy is optimistic.
-- The held-out set is also synthetic and written by the same author as the guard patterns, and the guard result rests on only 9 answered listings.
+- The held-out set is also synthetic and written by the same author as the guard patterns, and the v0.7 guard result rests on only 9 answered listings.
+- Version 0.8 was run once, on the held-out set only, so its run-to-run variation is unknown.
 - Small sample sizes. Differences between models are not statistically meaningful.
 - No real listings or real contact details are used. No site was scraped.
