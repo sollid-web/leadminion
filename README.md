@@ -17,6 +17,8 @@ leads, and asks a human before it reveals any contact detail. It was built for
 Cortensor Hackathon #5, and its main job is to **measure** how far a small hosted model can
 be trusted with that work, using the SDK's own building blocks.
 
+**Demo video:** [Watch on YouTube](https://youtu.be/k2ARDOsbxkQ)
+
 ## Read This First
 
 1. [At a Glance](#at-a-glance) for what this is and is not.
